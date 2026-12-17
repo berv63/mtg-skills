@@ -281,7 +281,7 @@ this plainly if a check of `csv_files_name_only` in `needs_result.json` is highe
 
 **Header detection** (`_find_header` in `compute_needs.py`) matches case-insensitively against a
 short candidate list per column (see the constants near the top of the file). If a real
-mythic.tools export uses different header text than what's listed, either add the real header
+export (Deck Lotus or another tool) uses different header text than what's listed, either add the real header
 string to the relevant candidate list or rename the column before running — don't silently accept
 a file falling back to name-only matching when it actually has printing detail under an
 unrecognized header.

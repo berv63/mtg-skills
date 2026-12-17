@@ -47,8 +47,10 @@ currently working in — no dedicated `projects/<name>/` folder needed.
    REFERENCE.md "Building CARD_LIST from the shared sets/ cache". Done when the row count matches
    the selected subsets' combined card count from step 0 exactly.
 
-3. **Gather ownership data.** Tell the user to place a collection export CSV (e.g. from
-   mythic.tools) and, optionally, plain-text decklists into the ownership folder resolved in step 1
+3. **Gather ownership data.** Tell the user to place a collection export CSV from Deck Lotus
+   (https://lotus.berv.us → Inventory → **CSV**, filtered to the set, saved as `collection_<anything>.csv`;
+   its `Count`, `Name`, `Set` and `Collector Number` columns are recognised as-is) and, optionally,
+   plain-text decklists into the ownership folder resolved in step 1
    (inside the current working directory) — this folder is reused across every future run for this
    set *as long as you keep working from the same directory*; a different working directory starts
    fresh and needs its own copy. See REFERENCE.md "The ownership folder" for the exact

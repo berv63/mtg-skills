@@ -77,7 +77,7 @@ collector actually sees.
 
 **This has a real, opposite-direction cost for `mtg-checklist-needs`.** That skill's
 `compute_needs.py` matches ownership by exact name string against a collection export — and a
-collection export (mythic.tools or similar) is far more likely to list the Oracle name
+collection export (Deck Lotus or similar) is far more likely to list the Oracle name
 (`"Trailblazer's Boots"`) than the flavor name, since that's the functional card being tracked.
 A `CARD_LIST` built from this cache's `name` field would then fail to match that ownership record
 at all (`names_with_zero_owned` would wrongly include it even if the user owns copies under the
